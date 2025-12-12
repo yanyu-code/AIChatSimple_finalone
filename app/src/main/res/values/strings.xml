@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智能聊天助手</string>
+    <string name="hint_message">输入消息...</string>
+    <string name="btn_send">发送</string>
+    <string name="welcome_message">你好！我是AI助手，有什么可以帮你的吗？</string>
+    <!-- 菜单文本 -->
+    <string name="menu_clear">清空对话</string>
+    <string name="menu_settings">设置</string>
+    <string name="menu_about">关于</string>
+
+    <!-- 对话框文本 -->
+    <string name="dialog_clear_title">清空对话</string>
+    <string name="dialog_clear_message">确定要清空所有对话记录吗？此操作不可恢复。</string>
+    <string name="dialog_clear_confirm">清空</string>
+    <string name="dialog_clear_cancel">取消</string>
+
+    <string name="dialog_about_title">关于AI聊天助手</string>
+    <string name="dialog_about_message">版本：1.0.0\n描述：智能聊天应用</string>
+    <string name="dialog_about_ok">确定</string>
+</resources>

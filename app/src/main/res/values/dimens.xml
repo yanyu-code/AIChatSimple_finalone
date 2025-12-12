@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 输入框内边距 -->
+    <dimen name="input_padding_left">72dp</dimen>
+    <dimen name="input_padding_right">72dp</dimen>
+
+    <!-- 聊天区域边距 -->
+    <dimen name="chat_padding_left">8dp</dimen>
+    <dimen name="chat_padding_right">8dp</dimen>
+</resources>
